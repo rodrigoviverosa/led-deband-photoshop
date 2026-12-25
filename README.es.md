@@ -10,6 +10,10 @@ Plugin gratuito de Photoshop que quita las franjas que dejan las luces LED en fo
 
 > **Versión inicial (0.3.2).** Probada con un solo evento y una cámara (Sony A7 V), en Photoshop 2027 para Mac, en 8 y 16 bits. No tiene nada exclusivo de Mac y debería funcionar también en Windows, pero todavía no se ha probado ahí.
 
+<img src="ejemplo.jpg" width="560" alt="Tres detalles de una foto antes y después: desaparecen las franjas del piso del escenario, una mano y un bombo">
+
+*Detalles de una foto real, corregida con la opción Intensa y sin otros retoques.*
+
 ## Instalación
 
 1. Necesitas Photoshop 24.4 o más nuevo y la app Creative Cloud.

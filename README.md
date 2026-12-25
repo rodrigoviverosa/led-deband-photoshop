@@ -10,6 +10,10 @@ Free Photoshop plugin that removes the bands LED lights leave in photos taken wi
 
 > **Early version (0.3.2).** Tested on one event shot with one camera (Sony A7 V), in Photoshop 2027 on macOS, in 8 and 16 bits. It has no Mac-only code and should also work on Windows, but that has not been tested yet.
 
+<img src="example.jpg" width="560" alt="Three details of a photo before and after: the stripes on the stage floor, a hand and a drum are gone">
+
+*Details of one real photo, corrected with the Strong option and no other retouching.*
+
 ## Install
 
 1. You need Photoshop 24.4 or later and the Creative Cloud app.
