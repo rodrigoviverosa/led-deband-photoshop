@@ -1,12 +1,14 @@
+<img src="icon.png" width="96" alt="">
+
 # LED Deband
 
-Plugin gratuito de Photoshop que quita las franjas que dejan las luces LED en fotos hechas con obturador electrónico. Por **Rodrigo Viveros**.
+Plugin gratuito de Photoshop que quita las franjas que dejan las luces LED en fotos hechas con obturador electrónico. Por **Rodrigo Viveros**, [windshaped.com](https://www.windshaped.com).
 
 [English](README.md) | **Español**
 
 ### [Descargar LED Deband](https://github.com/rodrigoviverosa/led-deband-photoshop/raw/main/LED-Deband.ccx)
 
-> **Versión inicial (0.3).** Probada con un solo evento y una cámara (Sony A7 V), en Photoshop 2027 para Mac, en 8 y 16 bits. No tiene nada exclusivo de Mac y debería funcionar también en Windows, pero todavía no se ha probado ahí.
+> **Versión inicial (0.3.1).** Probada con un solo evento y una cámara (Sony A7 V), en Photoshop 2027 para Mac, en 8 y 16 bits. No tiene nada exclusivo de Mac y debería funcionar también en Windows, pero todavía no se ha probado ahí.
 
 ## Instalación
 
