@@ -8,7 +8,7 @@ Free Photoshop plugin that removes the bands LED lights leave in photos taken wi
 
 ### [Download LED Deband](https://github.com/rodrigoviverosa/led-deband-photoshop/raw/main/LED-Deband.ccx)
 
-> **Early version (0.3.1).** Tested on one event shot with one camera (Sony A7 V), in Photoshop 2027 on macOS, in 8 and 16 bits. It has no Mac-only code and should also work on Windows, but that has not been tested yet.
+> **Early version (0.3.2).** Tested on one event shot with one camera (Sony A7 V), in Photoshop 2027 on macOS, in 8 and 16 bits. It has no Mac-only code and should also work on Windows, but that has not been tested yet.
 
 ## Install
 

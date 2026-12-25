@@ -8,7 +8,7 @@ Plugin gratuito de Photoshop que quita las franjas que dejan las luces LED en fo
 
 ### [Descargar LED Deband](https://github.com/rodrigoviverosa/led-deband-photoshop/raw/main/LED-Deband.ccx)
 
-> **Versión inicial (0.3.1).** Probada con un solo evento y una cámara (Sony A7 V), en Photoshop 2027 para Mac, en 8 y 16 bits. No tiene nada exclusivo de Mac y debería funcionar también en Windows, pero todavía no se ha probado ahí.
+> **Versión inicial (0.3.2).** Probada con un solo evento y una cámara (Sony A7 V), en Photoshop 2027 para Mac, en 8 y 16 bits. No tiene nada exclusivo de Mac y debería funcionar también en Windows, pero todavía no se ha probado ahí.
 
 ## Instalación
 
